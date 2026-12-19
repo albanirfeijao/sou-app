@@ -1,13 +1,13 @@
 ---
-title: Exclusão de conta — Sou
+title: Exclusão de conta — Sou - Controle Financeiro
 permalink: /exclusao-de-conta
 ---
 
-# Exclusão de conta — Sou
+# Exclusão de conta — Sou - Controle Financeiro
 
-Última atualização: 27/09/2026
+Última atualização: 19/12/2026
 
-Esta página explica como excluir sua conta do aplicativo **Sou** (Android, publicado na Google Play por Albani Feijao) e os dados associados a ela.
+Esta página explica como excluir sua conta do aplicativo **Sou - Controle Financeiro** (Android, publicado na Google Play pelo desenvolvedor **Bean Tools**) e os dados associados a ela.
 
 ## Como excluir pelo app
 
